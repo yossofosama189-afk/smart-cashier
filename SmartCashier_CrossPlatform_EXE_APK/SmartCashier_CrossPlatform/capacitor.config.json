@@ -1,0 +1,9 @@
+{
+  "appId": "com.kabaly.smartcashier",
+  "appName": "SmartCashier Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}

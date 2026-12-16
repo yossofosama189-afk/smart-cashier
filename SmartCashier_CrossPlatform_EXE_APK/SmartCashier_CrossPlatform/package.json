@@ -1,0 +1,40 @@
+{
+  "name": "smart-cashier-kabaly",
+  "version": "1.0.0",
+  "description": "سمارت كاشير برو — نظام إدارة السوبر ماركت للويندوز والأندرويد",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:exe": "electron-builder --win",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.kabaly.smartcashier",
+    "productName": "SmartCashier_Pro",
+    "files": [
+      "electron/**/*",
+      "www/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}
